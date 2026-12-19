@@ -12,7 +12,7 @@
 Плагин Orca для Windows. Он открывает плавающее пиксельное окно, в котором ваши локальные агенты Orca, их воркеры и субагенты показаны персонажами, каждый с подписью: провайдер, роль и проект. Вы выбираете, что показывает окно:
 
 - **Официальный офис** (`oficina`, по умолчанию): [Pixtuoid](https://github.com/pixtuoid/pixtuoid) v0.23.0 от Ivan Wang, как он выпущен.
-- **Dungeons & Agents** (`dungeon`): [Dungeons & Agents](https://github.com/icaceresc/dungeons-and-agents), фэнтези-мод Pixtuoid. Офис становится лагерем и этажами подземелья, каждый агент — искателем приключений, чей класс показывает его роль, а щелчок по искателю приключений открывает его сессию в Orca.
+- **Dungeons & Agents** (`dungeon`): [Dungeons & Agents](https://github.com/icacerescai/dungeons-and-agents), фэнтези-мод Pixtuoid. Офис становится лагерем и этажами подземелья, каждый агент — искателем приключений, чей класс показывает его роль, а щелчок по искателю приключений открывает его сессию в Orca.
 
 ![Демо-рабочие области: два оркестратора с воркерами Codex, Antigravity и Claude Code и субагентом Explore](docs/office-roles.png)
 
@@ -38,7 +38,7 @@
 
 ## Установка из Orca
 
-1. В Orca откройте **Settings → Plugins**, выберите **From a Git URL…** и введите `https://github.com/icaceresc/pixtuoid-orca-windows` или выполните `orca plugin install icaceresc/pixtuoid-orca-windows`. Перед установкой Orca покажет, какой доступ запрашивает плагин (см. ниже).
+1. В Orca откройте **Settings → Plugins**, выберите **From a Git URL…** и введите `https://github.com/icacerescai/pixtuoid-orca-windows` или выполните `orca plugin install icacerescai/pixtuoid-orca-windows`. Перед установкой Orca покажет, какой доступ запрашивает плагин (см. ниже).
 2. В палитре команд выполните **Pixtuoid: Install or update the office app** для официального офиса или **Pixtuoid: Use Dungeons & Agents**. Команда скачивает сборку, проверяет её закреплённый SHA-256 и подключает агентов, о которых сообщает Orca.
 3. Выполните **Pixtuoid: Open office window** или щёлкните **Pixtuoid** в строке состояния Orca.
 
@@ -58,7 +58,9 @@
 | `workspace:write` | Выводить сессию этого агента на передний план |
 | `notifications:show` | Сообщать, когда агент ждёт вас |
 
-**Обновление.** Плагин обновляет Orca (**Settings → Plugins** или `orca plugin update icaceresc.pixtuoid-office`). **Pixtuoid: Install or update the office app** обновляет приложение офиса до сборки, которую плагин закрепляет для его режима, и снова открывает окно, если оно было открыто. Ежедневный workflow в этом репозитории ищет новый стабильный выпуск Pixtuoid, проверяет его SHA-256, запускает тесты и предлагает новое закрепление на проверку; сам он никогда не сливает изменения.
+**Обновление.** Плагин обновляет Orca (**Settings → Plugins** или `orca plugin update icacerescai.pixtuoid-office`). **Pixtuoid: Install or update the office app** обновляет приложение офиса до сборки, которую плагин закрепляет для его режима, и снова открывает окно, если оно было открыто. Ежедневный workflow в этом репозитории ищет новый стабильный выпуск Pixtuoid, проверяет его SHA-256, запускает тесты и предлагает новое закрепление на проверку; сам он никогда не сливает изменения.
+
+**Установили до 19 декабря 2026 года?** В Orca плагин называется `icaceresc.pixtuoid-office`, по прежнему имени его аккаунта GitHub, а новое имя для Orca — другой плагин. Ваш продолжит работать, но установка из каталога перестаёт получать новые версии. Чтобы перейти, выполните `orca plugin uninstall icaceresc.pixtuoid-office`, а затем `orca plugin install icacerescai/pixtuoid-orca-windows`.
 
 ## Что показывается
 
@@ -135,7 +137,7 @@
 Поддерживаемый способ — плагин. Чтобы работать над адаптером или установить собственную сборку:
 
 ```powershell
-git clone https://github.com/icaceresc/pixtuoid-orca-windows.git
+git clone https://github.com/icacerescai/pixtuoid-orca-windows.git
 cd pixtuoid-orca-windows
 py -3 instalar.py                     # официальный офис; --modo dungeon для Dungeons & Agents
 py -3 -m unittest -v test_oficina test_instalar
@@ -153,6 +155,6 @@ py -3 -m unittest -v test_oficina test_instalar
 
 - Этот плагин: [лицензия MIT](LICENSE).
 - [Pixtuoid](https://github.com/pixtuoid/pixtuoid) от Ivan Wang, лицензия MIT. Скачивается при установке, не распространяется повторно.
-- [Dungeons & Agents](https://github.com/icaceresc/dungeons-and-agents), мод Pixtuoid, лицензия MIT. Скачивается при установке, не распространяется повторно.
+- [Dungeons & Agents](https://github.com/icacerescai/dungeons-and-agents), мод Pixtuoid, лицензия MIT. Скачивается при установке, не распространяется повторно.
 - Значки флагов: [lipis/flag-icons](https://github.com/lipis/flag-icons) v7.2.3, [лицензия MIT](docs/flags/LICENSE).
 - Orca — отдельный продукт и не входит в комплект. Это независимый плагин, а не официальный проект Pixtuoid или Orca.

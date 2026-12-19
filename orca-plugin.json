@@ -6,11 +6,11 @@
   "version": "3.0.1",
   "description": "Opens a floating pixel-art office on Windows where your Orca agents, their workers and subagents appear as coworkers: the official Pixtuoid office, or Dungeons & Agents, where clicking an adventurer opens its session in Orca.",
   "author": {
-    "name": "icaceresc",
-    "url": "https://github.com/icaceresc"
+    "name": "icacerescai",
+    "url": "https://github.com/icacerescai"
   },
-  "repository": "https://github.com/icaceresc/pixtuoid-orca-windows",
-  "homepage": "https://github.com/icaceresc/pixtuoid-orca-windows",
+  "repository": "https://github.com/icacerescai/pixtuoid-orca-windows",
+  "homepage": "https://github.com/icacerescai/pixtuoid-orca-windows",
   "license": "MIT",
   "engines": {
     "orca": ">=1.4.265"

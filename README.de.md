@@ -12,7 +12,7 @@
 Ein Orca-Plugin für Windows. Es öffnet ein schwebendes Pixel-Art-Fenster, in dem deine lokalen Orca-Agenten, ihre Worker und ihre Subagenten als Figuren erscheinen, jeweils mit Anbieter, Rolle und Projekt beschriftet. Du wählst, was das Fenster zeigt:
 
 - **Das offizielle Büro** (`oficina`, die Voreinstellung): [Pixtuoid](https://github.com/pixtuoid/pixtuoid) v0.23.0 von Ivan Wang, wie veröffentlicht.
-- **Dungeons & Agents** (`dungeon`): [Dungeons & Agents](https://github.com/icaceresc/dungeons-and-agents), ein Fantasy-Mod von Pixtuoid. Das Büro wird zu einem Lager und Dungeon-Etagen, jeder Agent zu einem Abenteurer, dessen Klasse seine Rolle zeigt, und ein Klick auf einen Abenteurer öffnet seine Sitzung in Orca.
+- **Dungeons & Agents** (`dungeon`): [Dungeons & Agents](https://github.com/icacerescai/dungeons-and-agents), ein Fantasy-Mod von Pixtuoid. Das Büro wird zu einem Lager und Dungeon-Etagen, jeder Agent zu einem Abenteurer, dessen Klasse seine Rolle zeigt, und ein Klick auf einen Abenteurer öffnet seine Sitzung in Orca.
 
 ![Demo-Arbeitsbereiche: zwei Orchestratoren mit Codex-, Antigravity- und Claude-Code-Workern und einem Explore-Subagenten](docs/office-roles.png)
 
@@ -38,7 +38,7 @@ Ein Orca-Plugin für Windows. Es öffnet ein schwebendes Pixel-Art-Fenster, in d
 
 ## Installation aus Orca
 
-1. Öffne in Orca **Settings → Plugins**, wähle **From a Git URL…** und gib `https://github.com/icaceresc/pixtuoid-orca-windows` ein, oder führe `orca plugin install icaceresc/pixtuoid-orca-windows` aus. Vor der Installation zeigt Orca die Zugriffe, die das Plugin anfordert (unten).
+1. Öffne in Orca **Settings → Plugins**, wähle **From a Git URL…** und gib `https://github.com/icacerescai/pixtuoid-orca-windows` ein, oder führe `orca plugin install icacerescai/pixtuoid-orca-windows` aus. Vor der Installation zeigt Orca die Zugriffe, die das Plugin anfordert (unten).
 2. Führe in der Befehlspalette **Pixtuoid: Install or update the office app** für das offizielle Büro aus, oder **Pixtuoid: Use Dungeons & Agents**. Der Befehl lädt den Build herunter, prüft seinen festgelegten SHA-256 und verbindet die Agenten, die Orca meldet.
 3. Führe **Pixtuoid: Open office window** aus, oder klicke in Orcas Statusleiste auf **Pixtuoid**.
 
@@ -58,7 +58,9 @@ Ein Orca-Plugin für Windows. Es öffnet ein schwebendes Pixel-Art-Fenster, in d
 | `workspace:write` | Die Sitzung dieses Agenten in den Vordergrund holen |
 | `notifications:show` | Melden, wenn ein Agent dich braucht |
 
-**Aktualisieren.** Orca aktualisiert das Plugin (**Settings → Plugins**, oder `orca plugin update icaceresc.pixtuoid-office`). **Pixtuoid: Install or update the office app** bringt die Büro-App auf den Build, den das Plugin für ihren Modus festlegt, und öffnet das Fenster wieder, wenn es offen war. Ein täglicher Workflow in diesem Repository sucht nach einer neuen stabilen Pixtuoid-Version, prüft ihren SHA-256, führt die Tests aus und schlägt den neuen Pin zur Prüfung vor; er führt nie selbst zusammen.
+**Aktualisieren.** Orca aktualisiert das Plugin (**Settings → Plugins**, oder `orca plugin update icacerescai.pixtuoid-office`). **Pixtuoid: Install or update the office app** bringt die Büro-App auf den Build, den das Plugin für ihren Modus festlegt, und öffnet das Fenster wieder, wenn es offen war. Ein täglicher Workflow in diesem Repository sucht nach einer neuen stabilen Pixtuoid-Version, prüft ihren SHA-256, führt die Tests aus und schlägt den neuen Pin zur Prüfung vor; er führt nie selbst zusammen.
+
+**Vor dem 19. Dezember 2026 installiert?** Orca führt das Plugin als `icaceresc.pixtuoid-office`, nach dem früheren Namen seines GitHub-Kontos, und behandelt den neuen Namen als anderes Plugin. Deines läuft weiter, aber eine Installation aus dem Katalog bekommt keine neuen Versionen mehr. Zum Umsteigen führe `orca plugin uninstall icaceresc.pixtuoid-office` und dann `orca plugin install icacerescai/pixtuoid-orca-windows` aus.
 
 ## Was es zeigt
 
@@ -135,7 +137,7 @@ Live gesehen mit Orca 1.4.265 und 1.4.266, oder mit 1.4.263, wo angegeben. Alle 
 Das Plugin ist der unterstützte Weg. Um am Adapter zu arbeiten oder einen eigenen Build zu installieren:
 
 ```powershell
-git clone https://github.com/icaceresc/pixtuoid-orca-windows.git
+git clone https://github.com/icacerescai/pixtuoid-orca-windows.git
 cd pixtuoid-orca-windows
 py -3 instalar.py                     # offizielles Büro; --modo dungeon für Dungeons & Agents
 py -3 -m unittest -v test_oficina test_instalar
@@ -153,6 +155,6 @@ Führe **Pixtuoid: Remove downloaded app and local data** aus und deinstalliere 
 
 - Dieses Plugin: [MIT-Lizenz](LICENSE).
 - [Pixtuoid](https://github.com/pixtuoid/pixtuoid) von Ivan Wang, MIT-Lizenz. Wird bei der Installation heruntergeladen, nicht weiterverbreitet.
-- [Dungeons & Agents](https://github.com/icaceresc/dungeons-and-agents), ein Mod von Pixtuoid, MIT-Lizenz. Wird bei der Installation heruntergeladen, nicht weiterverbreitet.
+- [Dungeons & Agents](https://github.com/icacerescai/dungeons-and-agents), ein Mod von Pixtuoid, MIT-Lizenz. Wird bei der Installation heruntergeladen, nicht weiterverbreitet.
 - Flaggen-Icons: [lipis/flag-icons](https://github.com/lipis/flag-icons) v7.2.3, [MIT-Lizenz](docs/flags/LICENSE).
 - Orca ist ein eigenständiges Produkt und nicht enthalten. Dies ist ein unabhängiges Plugin, kein offizielles Projekt von Pixtuoid oder Orca.

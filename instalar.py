@@ -27,7 +27,7 @@ ARCHIVE = f"pixtuoid-v{VERSION}-x86_64-pc-windows-msvc.zip"
 SHA256 = "e52205aba4061112f94f40529d920e0346c98c0f4123edeceebee12e80303dad"
 RELEASE = f"https://github.com/pixtuoid/pixtuoid/releases/download/v{VERSION}/{ARCHIVE}"
 DUNGEON_VERSION = "1.0.1"
-DUNGEON_RELEASE = (f"https://github.com/icaceresc/dungeons-and-agents/releases/download/v{DUNGEON_VERSION}/"
+DUNGEON_RELEASE = (f"https://github.com/icacerescai/dungeons-and-agents/releases/download/v{DUNGEON_VERSION}/"
                    f"dungeons-and-agents-v{DUNGEON_VERSION}-x86_64-pc-windows-msvc.zip")
 DUNGEON_SHA256 = "be69b42c7aa399b5ffecd5f41f185a941324d4a852dd9176bf432a86cc17596f"
 MODES = ("oficina", "dungeon")
