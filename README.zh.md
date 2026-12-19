@@ -12,7 +12,7 @@
 一个适用于 Windows 的 Orca 插件。它打开一个悬浮的像素风窗口，把你本机的 Orca 智能体、它们的 worker 和子智能体显示为角色，每个都标有提供方、角色和项目。你可以选择窗口显示什么：
 
 - **官方办公室**（`oficina`，默认）：Ivan Wang 的 [Pixtuoid](https://github.com/pixtuoid/pixtuoid) v0.23.0，与发布版一致。
-- **Dungeons & Agents**（`dungeon`）：[Dungeons & Agents](https://github.com/icaceresc/dungeons-and-agents)，Pixtuoid 的奇幻模组。办公室变成营地和地下城楼层，每个智能体都是一名冒险者，其职业表示它的角色；点击冒险者会在 Orca 中打开它的会话。
+- **Dungeons & Agents**（`dungeon`）：[Dungeons & Agents](https://github.com/icacerescai/dungeons-and-agents)，Pixtuoid 的奇幻模组。办公室变成营地和地下城楼层，每个智能体都是一名冒险者，其职业表示它的角色；点击冒险者会在 Orca 中打开它的会话。
 
 ![演示工作区：两个编排者，带有 Codex、Antigravity 和 Claude Code 的 worker 以及一个 Explore 子智能体](docs/office-roles.png)
 
@@ -38,7 +38,7 @@
 
 ## 从 Orca 安装
 
-1. 在 Orca 中打开 **Settings → Plugins**，选择 **From a Git URL…** 并输入 `https://github.com/icaceresc/pixtuoid-orca-windows`，或运行 `orca plugin install icaceresc/pixtuoid-orca-windows`。安装前，Orca 会显示插件请求的访问权限（见下文）。
+1. 在 Orca 中打开 **Settings → Plugins**，选择 **From a Git URL…** 并输入 `https://github.com/icacerescai/pixtuoid-orca-windows`，或运行 `orca plugin install icacerescai/pixtuoid-orca-windows`。安装前，Orca 会显示插件请求的访问权限（见下文）。
 2. 在命令面板中，运行 **Pixtuoid: Install or update the office app** 安装官方办公室，或运行 **Pixtuoid: Use Dungeons & Agents**。它会下载构建、校验其固定的 SHA-256，并连接 Orca 报告的智能体。
 3. 运行 **Pixtuoid: Open office window**，或点击 Orca 状态栏中的 **Pixtuoid**。
 
@@ -58,7 +58,9 @@
 | `workspace:write` | 把该智能体的会话带到前台 |
 | `notifications:show` | 在智能体需要你时提醒你 |
 
-**更新。** 插件由 Orca 更新（**Settings → Plugins**，或 `orca plugin update icaceresc.pixtuoid-office`）。**Pixtuoid: Install or update the office app** 会把办公室应用更新到插件为其模式固定的构建，并在窗口原本打开时重新打开它。本仓库的每日工作流会查找 Pixtuoid 新的稳定版本，校验其 SHA-256，运行测试，并提出新的固定版本供审查；它从不自行合并。
+**更新。** 插件由 Orca 更新（**Settings → Plugins**，或 `orca plugin update icacerescai.pixtuoid-office`）。**Pixtuoid: Install or update the office app** 会把办公室应用更新到插件为其模式固定的构建，并在窗口原本打开时重新打开它。本仓库的每日工作流会查找 Pixtuoid 新的稳定版本，校验其 SHA-256，运行测试，并提出新的固定版本供审查；它从不自行合并。
+
+**在 2026 年 12 月 19 日之前安装的？** 它在 Orca 中的名称是 `icaceresc.pixtuoid-office`，来自其 GitHub 账号以前的名字，而 Orca 把新名称视为另一个插件。你现有的插件会继续工作，但从目录安装的不会再收到新版本。要迁移，先运行 `orca plugin uninstall icaceresc.pixtuoid-office`，再运行 `orca plugin install icacerescai/pixtuoid-orca-windows`。
 
 ## 显示内容
 
@@ -135,7 +137,7 @@ Orca 在这台机器上识别出的每个智能体对应一个角色。子级穿
 插件是受支持的方式。若要开发适配器，或安装你自己的构建：
 
 ```powershell
-git clone https://github.com/icaceresc/pixtuoid-orca-windows.git
+git clone https://github.com/icacerescai/pixtuoid-orca-windows.git
 cd pixtuoid-orca-windows
 py -3 instalar.py                     # 官方办公室；Dungeons & Agents 用 --modo dungeon
 py -3 -m unittest -v test_oficina test_instalar
@@ -153,6 +155,6 @@ py -3 -m unittest -v test_oficina test_instalar
 
 - 本插件：[MIT 许可证](LICENSE)。
 - [Pixtuoid](https://github.com/pixtuoid/pixtuoid)，作者 Ivan Wang，MIT 许可证。在安装时下载，不再分发。
-- [Dungeons & Agents](https://github.com/icaceresc/dungeons-and-agents)，Pixtuoid 的模组，MIT 许可证。在安装时下载，不再分发。
+- [Dungeons & Agents](https://github.com/icacerescai/dungeons-and-agents)，Pixtuoid 的模组，MIT 许可证。在安装时下载，不再分发。
 - 旗帜图标：[lipis/flag-icons](https://github.com/lipis/flag-icons) v7.2.3，[MIT 许可证](docs/flags/LICENSE)。
 - Orca 是独立产品，不包含在内。这是一个独立的插件，不是 Pixtuoid 或 Orca 的官方项目。

@@ -12,7 +12,7 @@
 Windows 用の Orca プラグインです。フローティングのピクセルアートのウィンドウを開き、ローカルの Orca エージェント、そのワーカー、サブエージェントを、プロバイダー・役割・プロジェクトの名札付きのキャラクターとして表示します。ウィンドウに何を表示するかを選べます。
 
 - **公式のオフィス**（`oficina`、既定）：Ivan Wang による [Pixtuoid](https://github.com/pixtuoid/pixtuoid) v0.23.0 をそのまま使います。
-- **Dungeons & Agents**（`dungeon`）：Pixtuoid のファンタジー MOD である [Dungeons & Agents](https://github.com/icaceresc/dungeons-and-agents)。オフィスはキャンプとダンジョンの階になり、各エージェントは役割をクラスで示す冒険者になります。冒険者をクリックすると、その Orca のセッションが開きます。
+- **Dungeons & Agents**（`dungeon`）：Pixtuoid のファンタジー MOD である [Dungeons & Agents](https://github.com/icacerescai/dungeons-and-agents)。オフィスはキャンプとダンジョンの階になり、各エージェントは役割をクラスで示す冒険者になります。冒険者をクリックすると、その Orca のセッションが開きます。
 
 ![デモ用ワークスペース：Codex・Antigravity・Claude Code のワーカーと Explore サブエージェントを持つ 2 つのオーケストレーター](docs/office-roles.png)
 
@@ -38,7 +38,7 @@ Windows 用の Orca プラグインです。フローティングのピクセル
 
 ## Orca からインストール
 
-1. Orca で **Settings → Plugins** を開き、**From a Git URL…** を選んで `https://github.com/icaceresc/pixtuoid-orca-windows` を入力します。または `orca plugin install icaceresc/pixtuoid-orca-windows` を実行します。インストール前に、プラグインが求めるアクセス（下記）が表示されます。
+1. Orca で **Settings → Plugins** を開き、**From a Git URL…** を選んで `https://github.com/icacerescai/pixtuoid-orca-windows` を入力します。または `orca plugin install icacerescai/pixtuoid-orca-windows` を実行します。インストール前に、プラグインが求めるアクセス（下記）が表示されます。
 2. コマンドパレットで、公式のオフィスなら **Pixtuoid: Install or update the office app**、Dungeons & Agents なら **Pixtuoid: Use Dungeons & Agents** を実行します。ビルドをダウンロードし、固定された SHA-256 を確認し、Orca が報告するエージェントを接続します。
 3. **Pixtuoid: Open office window** を実行するか、Orca のステータスバーの **Pixtuoid** をクリックします。
 
@@ -58,7 +58,9 @@ Windows 用の Orca プラグインです。フローティングのピクセル
 | `workspace:write` | そのエージェントのセッションを前面に出すため |
 | `notifications:show` | エージェントが対応を求めていることを知らせるため |
 
-**更新。** プラグインは Orca が更新します（**Settings → Plugins**、または `orca plugin update icaceresc.pixtuoid-office`）。**Pixtuoid: Install or update the office app** は、オフィスのアプリをそのモードでプラグインが固定するビルドに更新し、開いていたウィンドウを再び開きます。このリポジトリの毎日のワークフローが Pixtuoid の新しい安定版を探し、SHA-256 を確認し、テストを実行して、新しい固定をレビュー用に提案します。自動でマージすることはありません。
+**更新。** プラグインは Orca が更新します（**Settings → Plugins**、または `orca plugin update icacerescai.pixtuoid-office`）。**Pixtuoid: Install or update the office app** は、オフィスのアプリをそのモードでプラグインが固定するビルドに更新し、開いていたウィンドウを再び開きます。このリポジトリの毎日のワークフローが Pixtuoid の新しい安定版を探し、SHA-256 を確認し、テストを実行して、新しい固定をレビュー用に提案します。自動でマージすることはありません。
+
+**2026 年 12 月 19 日より前にインストールした場合。** Orca ではプラグインが GitHub アカウントの以前の名前による `icaceresc.pixtuoid-office` になっていて、新しい名前は別のプラグインとして扱われます。今のものは動き続けますが、カタログからのインストールには新しいバージョンが届かなくなります。移行するには `orca plugin uninstall icaceresc.pixtuoid-office`、続けて `orca plugin install icacerescai/pixtuoid-orca-windows` を実行します。
 
 ## 表示内容
 
@@ -135,7 +137,7 @@ Orca 1.4.265 と 1.4.266 で（注記した項目は 1.4.263 で）ライブで�
 サポートしている方法はプラグインです。アダプターの開発や自分のビルドのインストールには、次のようにします。
 
 ```powershell
-git clone https://github.com/icaceresc/pixtuoid-orca-windows.git
+git clone https://github.com/icacerescai/pixtuoid-orca-windows.git
 cd pixtuoid-orca-windows
 py -3 instalar.py                     # 公式のオフィス。Dungeons & Agents は --modo dungeon
 py -3 -m unittest -v test_oficina test_instalar
@@ -153,6 +155,6 @@ py -3 -m unittest -v test_oficina test_instalar
 
 - このプラグイン：[MIT ライセンス](LICENSE)。
 - Ivan Wang による [Pixtuoid](https://github.com/pixtuoid/pixtuoid)、MIT ライセンス。インストール時にダウンロードし、再配布はしません。
-- Pixtuoid の MOD である [Dungeons & Agents](https://github.com/icaceresc/dungeons-and-agents)、MIT ライセンス。インストール時にダウンロードし、再配布はしません。
+- Pixtuoid の MOD である [Dungeons & Agents](https://github.com/icacerescai/dungeons-and-agents)、MIT ライセンス。インストール時にダウンロードし、再配布はしません。
 - 国旗アイコン：[lipis/flag-icons](https://github.com/lipis/flag-icons) v7.2.3、[MIT ライセンス](docs/flags/LICENSE)。
 - Orca は別の製品で、含まれていません。これは独立したプラグインで、Pixtuoid や Orca の公式プロジェクトではありません。

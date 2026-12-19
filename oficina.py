@@ -897,7 +897,7 @@ def orca_version_notice(orca):
         pass
     return (f"Orca {version} is newer than {VERIFIED_ORCA}, the version this office was verified "
             "with. It should keep working; if agents look wrong, check "
-            "github.com/icaceresc/pixtuoid-orca-windows for an update.")
+            "github.com/icacerescai/pixtuoid-orca-windows for an update.")
 
 def poll_wait(seconds_taken, failed=False, events=False, busy=False):
     """Seconds to wait before the next timed read: at least twice what the last read took.
