@@ -32,7 +32,7 @@ publication: authorized by the Human (merge PR #4, tag v2.0.0, `orca-plugin` top
 - [x] Real screenshots: docs/office.png is public (private repo label pixelated); other captures stay local
 - [x] READMEs (EN/ES/DE/JA) and CI (Python tests + `node --check` of the worker)
 - [x] Independent review of the diff: 2 medium + 5 low findings; fixed M1 (remove-data retry), M2 (re-entry id), L1 (Antigravity-owned subagents), L2/L3 (stop waits for exit, install rollback), L4 (marker only in new/empty folder); L5 (repeated start after a failed hook) accepted; remove-data verified in scratch with and without marker
-- [x] Push branch, open PR, CI green: https://github.com/icaceresc/pixtuoid-orca-windows/pull/4
+- [x] Push branch, open PR, CI green: https://github.com/icacerescai/pixtuoid-orca-windows/pull/4
 - [x] Palette commands run from Orca's real palette: Close (office-exit:0), Remove Data (data folder removed, marker-guarded), Install (failed first: no APPDATA in the worker; fixed, then 4 sources prepared), Open (office read Orca inside the worker), Close again with final code (0 cards, 0 folders left); geometry backed up and restored
 - [x] Real provider names for cross-provider children: Codex and Antigravity workers under a Claude root labelled "codex"/"antigravity" live, same character, no duplicate; Codex/OpenCode trees documented and registered as issue #5
 - [x] Second independent review (release delta): no blockers; fixed card I/O resilience, orca_json on odd answers, empty-folder cleanup, cards cleared at close, README root wording

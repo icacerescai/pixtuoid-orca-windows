@@ -276,9 +276,9 @@ class ModeTests(unittest.TestCase):
         self.assertIn("invalid choice", parse("--modo", "tavern"))
 
     def test_the_dungeon_pin_is_the_release_zip_and_its_digest(self):
-        # Verified on 2026-11-23 for the team-banners build: `gh release view v1.0.1
-        # --repo icacerescai/dungeons-and-agents` lists this digest, and sha256sum of the
-        # downloaded zip prints it.
+        # Verified on 2026-11-23 for the team-banners build, and again on 2026-12-21 at this URL:
+        # `gh release view v1.0.1 --repo icacerescai/dungeons-and-agents` lists this digest, and
+        # sha256sum of the downloaded zip prints it.
         self.assertEqual(instalar.pin_for("dungeon"), (
             "https://github.com/icacerescai/dungeons-and-agents/releases/download/v1.0.1/"
             "dungeons-and-agents-v1.0.1-x86_64-pc-windows-msvc.zip",
