@@ -89,7 +89,7 @@ with the compare link. Allowing Actions to open pull requests is a repository se
 - [x] READMEs EN/ES/DE/JA rewritten together; structure parity checked by script
 - [x] Live validation in Orca: the dispatching orchestrator, this Claude worker, Codex and Antigravity test workers, native Explore subagent; OpenCode test agent stopped by its usage limit
 - [x] Independent review of the final diff by another Worker (Codex, high effort): no blocker; fixed both medium findings (PR and dry runs now run in a read-only job; a subagent's `name` never stands in for its type) and the low one (placeholder used only when the kill-on-close job holds it, else none); 58 tests pass
-- [x] Push, PR to main, CI green (including the release workflow's dry run): https://github.com/icaceresc/pixtuoid-orca-windows/pull/7; unit (58 tests) and read-only dry-run jobs pass, release job skipped on pull requests; mergeable
+- [x] Push, PR to main, CI green (including the release workflow's dry run): https://github.com/icacerescai/pixtuoid-orca-windows/pull/7; unit (58 tests) and read-only dry-run jobs pass, release job skipped on pull requests; mergeable
 
 Pending Human actions, outside this mission's DONE:
 - Review and merge PR #7 (merge, tag and release are the Human's decisions).
